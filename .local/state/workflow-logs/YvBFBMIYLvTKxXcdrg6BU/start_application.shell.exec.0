@@ -1,0 +1,21 @@
+
+> rest-express@1.0.0 dev
+> NODE_ENV=development tsx server/index.ts
+
+[1G[0K4:01:40 PM [express] serving on port 5000
+4:01:46 PM [express] GET /api/auth/user 401 in 2ms :: {"message":"Unauthorized"}
+4:02:07 PM [express] GET /api/auth/user 401 in 0ms :: {"message":"Unauthorized"}
+4:03:27 PM [express] GET /api/login 302 in 22ms
+4:03:48 PM [express] GET /api/callback 302 in 220ms
+4:03:52 PM [express] GET /api/auth/user 200 in 8ms :: {"id":"55871737","email":"suyoglamichhane86@gmail.com","firstName":"suyog","lastName":"lamichhane","profileImageUrl":null,"createdAt":"2026-03-10T16:03:48.477Z","updatedAt":"2026-03-10T16:03:48.477Z"}
+4:03:53 PM [express] GET /api/profile 200 in 12ms :: {"userId":"55871737","role":"student","studyPreferences":null}
+4:03:53 PM [express] GET /api/study-plans 200 in 8ms :: []
+4:03:53 PM [express] GET /api/subjects 200 in 19ms :: []
+4:03:53 PM [express] GET /api/study-sessions 200 in 17ms :: []
+4:04:03 PM [express] GET /api/resources 200 in 31ms :: []
+4:04:56 PM [express] GET /api/logout 302 in 26ms
+4:05:02 PM [express] GET /api/auth/user 401 in 5ms :: {"message":"Unauthorized"}
+4:05:11 PM [express] GET /api/login 302 in 8ms
+4:06:03 PM [express] GET /api/auth/user 401 in 1ms :: {"message":"Unauthorized"}
+4:06:20 PM [express] GET /api/login 302 in 56ms
+4:10:13 PM [express] GET /api/auth/user 401 in 195ms :: {"message":"Unauthorized"}
