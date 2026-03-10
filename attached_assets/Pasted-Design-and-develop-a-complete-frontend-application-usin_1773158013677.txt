@@ -1,0 +1,99 @@
+Design and develop a complete frontend application using React with Vite based on the provided image. Carefully analyze the image and replicate the layout, structure, components, and styling as closely as possible.
+
+Requirements
+
+Use React + Vite for the project setup.
+
+Use custom CSS only for styling. Do not use Tailwind, Bootstrap, or other CSS frameworks.
+
+Use React Router DOM for all page routing.
+
+Do not implement any backend or server-side logic.
+
+All API calls must use this base URL:
+http://localhost:8080/api
+
+Do not create shared or centralized route configuration files. Define routes directly using React Router DOM.
+
+You may use helpful frontend libraries such as React Icons, Axios, and other lightweight UI utilities if needed.
+
+The UI must closely match the layout and design from the provided image.
+
+Features to Implement
+
+Build a complete frontend with full UI features, including:
+
+Authentication Pages
+
+Login
+
+Register
+
+Dashboard
+
+Summary cards
+
+Statistics widgets
+
+Recent activity section
+
+Navigation sidebar
+
+Top header/navbar
+
+Core Application Pages
+
+Dashboard overview
+
+User profile
+
+Settings
+
+Data management pages (list view, table view, detail view)
+
+Forms for create/edit actions
+
+Notifications or alerts section
+
+UI Components
+
+Sidebar navigation
+
+Header / navbar
+
+Reusable cards
+
+Buttons
+
+Tables
+
+Forms
+
+Modals
+
+Pagination
+
+Loading states
+
+Additional Requirements
+
+Ensure the UI is responsive for desktop and mobile.
+
+Create a clean and scalable folder structure (components, pages, services, styles, etc.).
+
+Use Axios for API requests with the base URL.
+
+Include proper component reuse and modular structure.
+
+Use React Icons where appropriate for UI icons.
+
+Output Expectations
+
+Provide the full project folder structure.
+
+Include all React pages, components, routing setup, and CSS files.
+
+Ensure the project is ready to run with Vite immediately.
+
+The final result should look like a modern dashboard-style web application based on the provided design.
+localhost
